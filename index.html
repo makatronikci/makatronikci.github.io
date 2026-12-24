@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>makatronikci · Mobile Games</title>
+<meta name="description" content="Casual mobile games by makatronikci: Just One More, Runaway Toast! and Bumpy Cargo.">
+<meta property="og:title" content="makatronikci · Mobile Games">
+<meta property="og:description" content="Small games, big “one more try”.">
+<meta property="og:image" content="https://makatronikci.github.io/assets/just-one-more.png">
+<link rel="icon" href="assets/just-one-more.png">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.6 ui-rounded,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#fdf6ea;color:#3b2b3f}
+[data-lang=en] .tr,[data-lang=tr] .en{display:none}
+header{position:relative;text-align:center;padding:72px 20px 56px;background:linear-gradient(170deg,#2b1b4d,#5b2d7a 60%,#b8487e);color:#fff}
+.lang{position:absolute;top:16px;right:16px;min-height:44px;padding:0 16px;border:1px solid #fff8;border-radius:99px;background:none;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.studio{margin:0;letter-spacing:.2em;font-size:14px;font-weight:700;color:#ffd9a0}
+h1{margin:12px auto;max-width:14ch;font-size:clamp(34px,8vw,60px);line-height:1.08}
+header p.sub{margin:0 auto;max-width:34ch;color:#f3e4ff}
+.icons{display:flex;justify-content:center;gap:16px;margin-top:32px}
+.icons img{display:block;width:clamp(72px,22vw,88px);height:auto;border-radius:22%;box-shadow:0 12px 28px #0006;animation:bob 4s ease-in-out infinite}
+.icons a:nth-child(2) img{animation-delay:-1.3s}.icons a:nth-child(3) img{animation-delay:-2.6s}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){.icons img{animation:none}html{scroll-behavior:auto}}
+main{width:min(720px,100% - 32px);margin:32px auto;display:grid;gap:24px}
+.game{background:var(--bg);border-radius:28px;padding:clamp(20px,5vw,32px);scroll-margin-top:16px}
+.jom{--bg:#fbe3f3;--c:#9c2778}.toast{--bg:#ffe8bd;--c:#8f4300}.cargo{--bg:#d5efff;--c:#135a85}
+.top{display:flex;gap:16px;align-items:center}
+.top img{width:80px;height:80px;border-radius:22%;flex:none}
+h2{margin:0;color:var(--c);font-size:clamp(24px,6vw,32px);line-height:1.15}
+h2 small{display:block;font-size:.6em}
+.badge{display:inline-block;margin:6px 0 0;padding:2px 12px;border-radius:99px;background:#fff;color:var(--c);font-size:13px;font-weight:700}
+.pitch{font-size:20px;font-weight:700;line-height:1.4;margin:20px 0 8px}
+ul{margin:0;padding-left:20px}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px;margin:20px 0 0}
+.links a{color:var(--c);font-weight:700;display:inline-flex;align-items:center;min-height:44px}
+.links a.get{background:var(--c);color:#fff;text-decoration:none;padding:0 24px;border-radius:99px;width:100%;justify-content:center}
+@media(min-width:520px){.links a.get{width:auto}}
+footer{text-align:center;padding:16px 20px 48px;font-size:15px}
+footer a{color:#5b2d7a;font-weight:700}
+</style>
+</head>
+<body>
+<header>
+<button class="lang" type="button"><span class="tr" lang="tr">EN</span><span class="en" lang="en">TR</span></button>
+<p class="studio">MAKATRONIKCI</p>
+<h1><span class="tr" lang="tr">Küçük oyunlar, “bir tur daha” dedirten eğlence.</span><span class="en" lang="en">Small games, big “one more try”.</span></h1>
+<p class="sub"><span class="tr" lang="tr">Kolay öğrenilen, hemen oynanan mobil oyunlar.</span><span class="en" lang="en">Casual mobile games that are easy to pick up.</span></p>
+<nav class="icons"><a href="#just-one-more" aria-label="Just One More"><img src="assets/just-one-more.png" width="88" height="88" alt=""></a><a href="#runaway-toast" aria-label="Runaway Toast!"><img src="assets/runaway-toast.png" width="88" height="88" alt=""></a><a href="#bumpy-cargo" aria-label="Bumpy Cargo"><img src="assets/bumpy-cargo.png" width="88" height="88" alt=""></a></nav>
+</header>
+<main>
+<article class="game jom" id="just-one-more">
+<div class="top"><img src="assets/just-one-more.png" width="96" height="96" alt=""><div><h2>Just One More</h2><p class="badge"><span class="tr" lang="tr">App Store ve Google Play’de yayında</span><span class="en" lang="en">Out now on the App Store and Google Play</span></p></div></div>
+<p class="pitch"><span class="tr" lang="tr">Biri farklı. Süre dolmadan bul!</span><span class="en" lang="en">One is different. Find it before time runs out!</span></p>
+<ul><li><span class="tr" lang="tr">Farklı parçaya dokun, sıradaki tura geç</span><span class="en" lang="en">Tap the odd piece to reach the next round</span></li><li><span class="tr" lang="tr">Izgara büyür, farklar inceldikçe incelir</span><span class="en" lang="en">Grids grow and differences get subtler</span></li><li><span class="tr" lang="tr">Skorunu geç, liderlik tablosunda yarış</span><span class="en" lang="en">Beat your best and climb the leaderboard</span></li></ul>
+<p class="links"><a class="get" href="https://apps.apple.com/app/id6817458016"><span class="tr" lang="tr">App Store’dan indir</span><span class="en" lang="en">Download on the App Store</span></a><a class="get" href="https://play.google.com/store/apps/details?id=com.berk.justonemore"><span class="tr" lang="tr">Google Play’den indir</span><span class="en" lang="en">Get it on Google Play</span></a><a href="/just-one-more-privacy/"><span class="tr" lang="tr">Gizlilik</span><span class="en" lang="en">Privacy</span></a><a href="/just-one-more-privacy/support/"><span class="tr" lang="tr">Destek</span><span class="en" lang="en">Support</span></a></p>
+</article><article class="game toast" id="runaway-toast">
+<div class="top"><img src="assets/runaway-toast.png" width="96" height="96" alt=""><div><h2>Runaway Toast!</h2><p class="badge"><span class="tr" lang="tr">Yakında</span><span class="en" lang="en">Coming soon</span></p></div></div>
+<p class="pitch"><span class="tr" lang="tr">Tost kaçtı, yakalayabilene aşk olsun!</span><span class="en" lang="en">The toast is on the run!</span></p>
+<ul><li><span class="tr" lang="tr">Zıplamak için dokun, yükseğe zıplamak için basılı tut</span><span class="en" lang="en">Tap to jump, hold to jump higher</span></li><li><span class="tr" lang="tr">Bölümler ve sonsuz mod</span><span class="en" lang="en">Levels and an Endless mode</span></li><li><span class="tr" lang="tr">Kahve fincanı topla, yeni tostlar aç</span><span class="en" lang="en">Collect coffee cups to unlock new toasts</span></li></ul>
+<p class="links"><a href="/runaway-toast-privacy/"><span class="tr" lang="tr">Gizlilik</span><span class="en" lang="en">Privacy</span></a><a href="/runaway-toast-privacy/support/"><span class="tr" lang="tr">Destek</span><span class="en" lang="en">Support</span></a></p>
+</article><article class="game cargo" id="bumpy-cargo">
+<div class="top"><img src="assets/bumpy-cargo.png" width="96" height="96" alt=""><div><h2>Bumpy Cargo <small class="tr" lang="tr">Hopla Kargo</small></h2><p class="badge"><span class="tr" lang="tr">Yakında</span><span class="en" lang="en">Coming soon</span></p></div></div>
+<p class="pitch"><span class="tr" lang="tr">Küçük bir uçak, cesur bir köpek ve bir kasa yumurta.</span><span class="en" lang="en">A tiny plane, a brave dog and a crate full of eggs.</span></p>
+<ul><li><span class="tr" lang="tr">Vadilerden geçip 20 dağ köyüne kargo taşı</span><span class="en" lang="en">Deliver to 20 mountain villages</span></li><li><span class="tr" lang="tr">Yumuşak in: yumurta kırılır, çorba dökülür</span><span class="en" lang="en">Land softly: eggs crack and soup spills</span></li><li><span class="tr" lang="tr">Balon Rallisi’nde yarış, skorunu paylaş</span><span class="en" lang="en">Race in Balloon Rally and share your score</span></li></ul>
+<p class="links"><a href="/bumpy-cargo-privacy/"><span class="tr" lang="tr">Gizlilik</span><span class="en" lang="en">Privacy</span></a><a href="/bumpy-cargo-privacy/support/"><span class="tr" lang="tr">Destek</span><span class="en" lang="en">Support</span></a></p>
+</article>
+</main>
+<footer>
+<p><span class="tr" lang="tr">Bir fikrin ya da sorunun mu var?</span><span class="en" lang="en">Got an idea or a question?</span><br><a href="mailto:makatronikci94@gmail.com">makatronikci94@gmail.com</a></p>
+<p>© 2026 makatronikci</p>
+</footer>
+<script>
+var r=document.documentElement;
+function set(l){r.dataset.lang=r.lang=l}
+var s;try{s=localStorage.getItem('lang')}catch(e){}
+set(s||(/^tr/i.test(navigator.language)?'tr':'en'));
+document.querySelector('.lang').onclick=function(){var l=r.lang==='tr'?'en':'tr';set(l);try{localStorage.setItem('lang',l)}catch(e){}};
+</script>
+</body>
+</html>
